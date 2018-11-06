@@ -1,3 +1,12 @@
+# 2018-11-06
+This release implements our four initial scores: Error, Absolute Error, Log score (single bin), and Log score (multi bin), with support for downloading as a CSV file (web app or API). In addition:
+
+- Scoring is now at the forecast model level and not the project one.
+- Added Target.is_date to flag date-related targets. Currently only non-date-related targets are used for scoring.
+- Removed the CDCData.unit field from forecasts, moving that information to Target.unit. This saves space and is faster. Web app supports viewing and editing it.
+- Changed CDCData.row_type to CDCData.is_point_row, which saves space and is faster.
+
+
 # 2018-09-21
 This release includes the following features:
 
