@@ -1,3 +1,23 @@
+# 2019-03-05
+Here are the changes since the last entry.
+
+- forecast validation now checks for a None point value. discovered because the visualization doesn't know how to handle those
+- did: [add "Team name" field to Model metadata #120]
+- fixed: [Bin-oriented scores do not account for missing zero-value bin rows #123]
+- did [Cache CSV file as part of scoring #108]
+- added Forecast.created_at field
+- fixed: [lost password link doesn't work #118]
+- added email notifications of failed uploads
+- added editing of user name and email
+- did: [Add web UI support to extract locations and targets from uploaded templates #111]. added highlighting of Target fields needing editing
+- fixed: [Interactively creating a project fails #115]
+- changed API forecast uploading to auto-create TimeZeros if missing
+- added PIT score (_'Probability Integral Transform (PIT)' score, defined for each predictive distribution (i.e., each
+    new target in a forecast) as `(s1 + s2)/2` where s1 is the sum of all bin row values _up to_ the true bin, and s2
+    is that same sum but also including the true bin_)
+- sped up mean absolute error page - now using ScoreValues instead of calculating dynamically
+
+
 # 2018-11-06
 This release implements our four initial scores: Error, Absolute Error, Log score (single bin), and Log score (multi bin), with support for downloading as a CSV file (web app or API). In addition:
 
