@@ -1,23 +1,15 @@
-This page summarizes how we set up the custom domain [https://www.zoltardata.com/](https://www.zoltardata.com/) to link
-to the internal [reichlab-forecast-repository.herokuapp.com](https://reichlab-forecast-repository.herokuapp.com/) Heroku 
-site.
+This page summarizes how we set up the custom domain [https://www.zoltardata.com/](https://www.zoltardata.com/) to link to the internal [reichlab-forecast-repository.herokuapp.com](https://reichlab-forecast-repository.herokuapp.com/) Heroku site.
 
 
 # Overview
 
-Zoltar is a [Django](https://www.djangoproject.com/) -based web app that's hosted at [Heroku](https://heroku.com/). The
-Heroku app name is _reichlab-forecast-repository_ (that choice predates our decision to name the app _Zoltar_), which
-Heroku serves by convention at [reichlab-forecast-repository.herokuapp.com](https://reichlab-forecast-repository.herokuapp.com/).
-To get the custom domain [https://www.zoltardata.com/](https://www.zoltardata.com/) to link to it, we had to configure
-two other services to work with the Heroku site ([namecheap.com/](https://www.namecheap.com) and
-[dnsimple.com](https://dnsimple.com)). Briefly, their roles:
+Zoltar is a [Django](https://www.djangoproject.com/)-based web app that's hosted at [Heroku](https://heroku.com/). The Heroku app name is _reichlab-forecast-repository_ (that choice predates our decision to name the app _Zoltar_), which Heroku serves by convention at [reichlab-forecast-repository.herokuapp.com](https://reichlab-forecast-repository.herokuapp.com/). To get the custom domain [https://www.zoltardata.com/](https://www.zoltardata.com/) to link to it, we had to configure two other services to work with the Heroku site ([namecheap.com/](https://www.namecheap.com) and [dnsimple.com](https://dnsimple.com)). Briefly, their roles:
 
 - Heroku: The web app itself (Django, Heroku Postgres, Heroku Redis, Heroku Scheduler)
 - Namecheap: Domain registrar for zoltar.com
 - DNSimple: DNS host
 
-While Namecheap provides a default DNS service, we had to use a dedicated one to get SSL (certificates, etc.) to work.
-We chose DNSimple for that.
+While Namecheap provides a default DNS service, we had to use a dedicated one to get SSL (certificates, etc.) to work. We chose DNSimple for that.
 
 Configurations of all three are documented below.
 
